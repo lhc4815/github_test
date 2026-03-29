@@ -1,2 +1,20 @@
-# github_test
-dev lecture for github
+# Cloud Project
+
+클라우드 프로젝트 레포지토리입니다.
+
+## 프로젝트 구조
+
+```
+├── src/          # 소스 코드
+├── tests/        # 테스트
+├── config/       # 설정 파일
+├── docs/         # 문서
+└── scripts/      # 스크립트
+```
+
+## 시작하기
+
+1. 레포지토리 클론
+2. 의존성 설치
+3. 설정 파일 구성
+4. 애플리케이션 실행
